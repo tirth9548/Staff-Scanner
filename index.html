@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hotel Grand Plaza • Staff QR Scanner</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="https://unpkg.com/html5-qrcode"></script>
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- Header -->
+    <header>
+<img src="Hotel Grand Plaza Logo.png" class="logo" alt="Hotel Grand Plaza Logo">
+        <div>
+            <h1>Hotel Grand Plaza</h1>
+            <p>Staff Booking Verification System</p>
+        </div>
+    </header>
+
+    <!-- Controls -->
+    <div class="controls">
+        <button id="startBtn">Start Scanner</button>
+        <button id="flashBtn">Flash</button>
+        <button id="clearBtn">Clear History</button>
+    </div>
+
+    <!-- Scanner -->
+    <div id="reader"></div>
+
+    <!-- Zoom Control -->
+    <div id="zoomControl" class="zoom-control" style="display: none;">
+        <div style="margin-bottom: 10px;">Zoom: <span id="zoomValue">1x</span></div>
+        <input type="range" id="zoomSlider" min="1" max="8" step="0.1" value="1">
+    </div>
+
+    <!-- Result Card -->
+    <div class="card" id="resultCard">
+        <h2>Booking Details</h2>
+        <div id="result">Waiting for scan...</div>
+    </div>
+
+    <!-- History -->
+    <div class="history">
+        <h2>Scan History</h2>
+        <ul id="historyList"></ul>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
